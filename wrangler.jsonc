@@ -1,0 +1,26 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "imgplace",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-07",
+  "assets": {
+    "directory": "./public",
+  },
+  "ratelimits": [
+    {
+      "name": "RL",
+      "namespace_id": "1",
+      "simple": {
+        "limit": 128,
+        "period": 10,
+      },
+    },
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "imgplace",
+      "database_id": "b083467a-e227-4510-a753-d7efe763eda3",
+    },
+  ],
+}

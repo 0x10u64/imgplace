@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>imgplace</title>
+    <link href="/css/style.css" type="text/css" rel="stylesheet" />
+  </head>
+  <body>
+    <main></main>
+
+    <div id="popup" class="popup" hidden>
+      <p id="popup-title">Image (0, 0)</p>
+      <form>
+        <span>
+          <label for="image-form-file">File</label>
+          <input
+            name="file"
+            id="image-form-file"
+            type="file"
+            accept="image/png,image/jpeg,image/gif,image/webp"
+          /><br />
+          (Max 16MB)
+        </span>
+        <span>
+          <input id="popup-submit" type="submit" value="Upload" />
+          <button id="popup-cancel">Cancel</button>
+        </span>
+      </form>
+      <p id="popup-status" hidden></p>
+    </div>
+
+    <div class="watermark">
+      <a target="_blank" href="https://x.com/0x10u64">0x10u64</a>
+    </div>
+
+    <script src="/js/index.js"></script>
+  </body>
+</html>
