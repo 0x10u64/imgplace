@@ -53,7 +53,9 @@ export default async (request, env) => {
         ),
       );
 
-      return Response.json(images);
+      return Response.json(images, {
+        headers: { "Cache-Control": "no-store" },
+      });
     } catch (err) {
       return Response.json(
         { error: err instanceof Error ? err.message : "GET error" },
@@ -141,6 +143,6 @@ export default async (request, env) => {
 
   return new Response("Method Not Allowed", {
     status: 405,
-    headers: { Allow: "GET, POST" },
+    headers: { Allow: "GET, POST", "Cache-Control": "no-store" },
   });
 };
